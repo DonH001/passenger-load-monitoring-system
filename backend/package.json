@@ -1,0 +1,19 @@
+{
+  "name": "passenger-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Real-Time Passenger Load Monitoring and GPS-Based Stop Pinning System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongoose": "^8.17.1",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
