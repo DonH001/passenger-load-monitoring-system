@@ -12,10 +12,10 @@
         />
 
         <q-toolbar-title>
-          Quasar App
+          Passenger Monitoring
         </q-toolbar-title>
 
-        <div>Quasar v{{ $q.version }}</div>
+        <div>Jeepney{{ $q.version }}</div>
       </q-toolbar>
     </q-header>
 
